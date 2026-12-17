@@ -1,0 +1,62 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "network-sentinel"
+version = "1.0.0"
+description = "Internal network configuration, simulation, and security monitoring system"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [
+    {name = "Network Sentinel Team"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Web Environment",
+    "Framework :: Flask",
+    "Intended Audience :: System Administrators",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: System :: Networking :: Monitoring",
+    "Topic :: System :: Networking :: Firewalls",
+]
+dependencies = [
+    "Flask==2.3.3",
+    "Werkzeug==3.0.1",
+    "streamlit>=1.26.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-cov>=4.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/example/network-sentinel"
+Repository = "https://github.com/example/network-sentinel"
+Issues = "https://github.com/example/network-sentinel/issues"
+
+[project.scripts]
+network-sentinel = "network_sentinel.app:main"
+network-sentinel-migrate = "network_sentinel.migrations.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["network_sentinel*"]
+exclude = ["build*", "dist*", "*.egg-info", "test_*.py", "__pycache__", ".venv", ".git", "test_venv"]
+
+[tool.setuptools.package-data]
+"network_sentinel" = [
+    "templates/*.html",
+    "static/*.css",
+    "migrations/*.py",
+    "migrations/*.sql",
+    "schema.sql",
+]

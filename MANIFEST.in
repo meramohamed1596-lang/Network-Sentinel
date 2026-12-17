@@ -1,0 +1,10 @@
+include README.md
+include requirements.txt
+include WINDOWS_RUNBOOK.md
+include LICENSE
+include pyproject.toml
+
+recursive-include templates *.html
+recursive-include static *.css
+recursive-include migrations *.py
+recursive-include migrations *.sql

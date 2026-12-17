@@ -1,0 +1,61 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Test artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE/Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+debug_*.py
+
+# Logs
+*.log
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Database sidecar files
+*.db-wal
+*.db-shm
+
+# Backups and local environments
+backups/
+test_venv/
+.kilo/
+
+# Test artifacts
+tests/artifacts/
